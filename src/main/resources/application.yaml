@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: dbconnect
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bootcamp
+    hikari:
+      username: admin
+      password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        default_schema: devbootcamp
